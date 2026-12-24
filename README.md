@@ -1,12 +1,14 @@
-# Borhan Kabir — Portfolio
+# KABIR — The Quiet Builder
 
 A responsive personal portfolio website built with plain HTML, CSS and JavaScript.
 
 ## Features
-- Minimal dark visual style with grey accents
-- Responsive layout and mobile navigation
-- About, selected projects, areas of interest and contact sections
-- No framework or build step required
+- Premium graphite identity: **KABIR — THE QUIET BUILDER**, with dark and light themes
+- Responsive accessible navigation, reduced-motion-aware reveals and keyboard focus styles
+- About, brand architecture, four work areas, six projects, six skill groups, experience timeline and future vision
+- Semantic, crawler-visible HTML with canonical, Open Graph, Twitter Card and page-description metadata
+- Static contact form that prepares a draft in the visitor's email app; it does not store or send messages
+- Local portrait and FIM artwork; no framework or build step required
 
 ## Run locally
 Open `index.html` in your browser.
@@ -17,10 +19,10 @@ Open `index.html` in your browser.
 3. Select `main` and `/ (root)`, then save.
 
 ## Personalise before publishing
-- Confirm the contact email and social links in `index.html`.
-- Add your verified skills, work experience and any additional projects.
-- Replace the BOBA Facebook placeholder link with the correct community page.
-- Add a profile photo if you want one; the current design intentionally uses typography instead.
+- The portfolio uses the supplied personal contact email and currently verified profile links.
+- Project descriptions distinguish known facts, current status and future ambitions; update them only when verified.
+- `assets/kabir-profile.jpg` and `assets/fim-launch-post.webp` are the local, reusable portfolio images.
+- The form opens an email draft; it is not a server-side contact service.
 
 ## Files
 - `index.html` — page structure and content
